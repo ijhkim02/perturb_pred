@@ -1,0 +1,25 @@
+# Python 3.9. 설계 리뷰까지 쓴 로컬 RTX 5090 환경(CUDA 12.8)을 고정한 것이다.
+# 연구실 RTX 3090에서는 드라이버에 맞춰 torch만 2.1.2+cu118로 바꿔 설치했고 나머지는 같다.
+# run마다 실제로 쓴 버전은 결과 디렉터리의 run_info.json에 device, torch로 남는다.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.7.0
+numpy==1.26.4
+scipy==1.10.1
+pandas==2.3.3
+scanpy==1.10.3
+anndata==0.10.8
+scvi-tools==1.1.6.post2
+lightning==2.6.0
+matplotlib==3.9.4
+seaborn==0.13.2
+scikit-learn==1.3.2
+umap-learn==0.5.7
+h5py==3.14.0
+adjustText==1.4.0
+# umap-learn does not pin numba; 0.60 breaks UMAP with a numba parfor error
+# ("Cannot add edge as dest node ..."), so pin the versions that work.
+numba==0.58.1
+llvmlite==0.41.1
+pynndescent==0.6.0
+# scGen on PyPI (2.1.0) does not work with scvi-tools 1.x; install the GitHub version (2.1.1)
+scgen @ git+https://github.com/theislab/scgen@d79e1f04233c30f9a4eb5b8d57718127909807d7

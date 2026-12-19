@@ -1,0 +1,11 @@
+# 입력 파일 체크섬. 받은 뒤 `md5sum -c CHECKSUMS.md5`로 확인한다.
+# data/raw: 01_download_data.py가 GEO에서 받은 원본, data/processed: 02_preprocess.py의 출력.
+# 학습에 쓰는 것은 data/processed 하나뿐이다. 원본 없이 전처리 결과만 둔 머신에서는
+# data/raw 줄이 'No such file'로 뜨는 것이 정상이다.
+464dcbb35efbda7dee8a8e59a09e049f *data/raw/GSE96583_batch2.genes.tsv.gz
+080d02ff2f80606430cff33cffea644a *data/raw/GSE96583_batch2.total.tsne.df.tsv.gz
+fbac682dfe89b625d08f35f1fb3d4f8c *data/raw/GSM2560248_2.1.mtx.gz
+e9805aba1649174af49f5473aadeeadf *data/raw/GSM2560248_barcodes.tsv.gz
+d27845a289fa51c58fb20574f307ecc7 *data/raw/GSM2560249_2.2.mtx.gz
+f3f0ecba22c2261148f412dd045f0446 *data/raw/GSM2560249_barcodes.tsv.gz
+1cbe7a1a3cfd4ee2ae8f55af8906067d *data/processed/kang_ifnb_hvg2000.h5ad

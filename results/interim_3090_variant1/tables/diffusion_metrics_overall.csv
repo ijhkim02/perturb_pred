@@ -1,0 +1,10 @@
+,r2_all,r2_all,r2_top100,r2_top100,mmd_top100,mmd_top100,var_ratio_top100,var_ratio_top100
+,mean,std,mean,std,mean,std,mean,std
+method,,,,,,,,
+control as-is,0.765,0.0874,0.5854,0.1289,0.3501,0.1516,0.4925,0.0802
+diffusion (cell type cond.),0.6926,0.1263,0.6235,0.1561,0.2507,0.1346,0.7007,0.0948
+diffusion (no cell type cond.),0.5227,,0.5299,,0.3055,,0.8828,
+diffusion from mean shift,0.7579,0.057,0.7295,0.1534,0.2395,0.144,0.7544,0.0744
+diffusion from scGen,0.709,0.02,0.7243,0.1171,0.2552,0.1647,0.4733,0.0832
+gene-space mean shift,0.8955,0.0628,0.8384,0.0913,0.1763,0.1139,0.4925,0.0802
+scGen,0.933,0.0562,0.9033,0.0842,0.2178,0.1476,0.0783,0.0364

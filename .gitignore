@@ -1,0 +1,13 @@
+# GEO 원본과 전처리 결과. 01, 02번 스크립트로 다시 만들 수 있고 md5는 CHECKSUMS.md5에 있다
+data/
+
+# 예측 세포를 통째로 담은 h5ad(run 하나에 13 MB). 지표(metrics.csv)와 run_info.json은 함께 둔다
+*.h5ad
+
+# 설계 리뷰 시점에 RTX 5090에서 돌린 결과. 이후 3090 결과로 대체되었다
+results_5090_backup/
+
+__pycache__/
+*.pyc
+lightning_logs/
+.ipynb_checkpoints/
